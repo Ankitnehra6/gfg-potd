@@ -22,7 +22,7 @@ nothing is worse than no commit.
 
 | Problems solved | Coding score | Institute rank | Longest streak |
 |:---:|:---:|:---:|:---:|
-| **551** | **1914** | **#3** | **24 days** |
+| **553** | **1924** | **#3** | **24 days** |
 
 </div>
 
@@ -30,7 +30,7 @@ nothing is worse than no commit.
 
 [→ GeeksforGeeks profile](https://www.geeksforgeeks.org/profile/ankitnehra20cse)
 
-<sub>Updated 13 Nov 2026 · refreshed daily by [stats.yml](.github/workflows/stats.yml)</sub>
+<sub>Updated 15 Dec 2026 · refreshed daily by [stats.yml](.github/workflows/stats.yml)</sub>
 
 <!-- stats:end -->
 
